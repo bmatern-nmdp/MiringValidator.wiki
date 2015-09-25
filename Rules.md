@@ -3,10 +3,10 @@
 ### MIRING rules are based on 8 general elements:
 
 MIRING Element 1 - Message Annotation
-   Message Generator Contact Information & Document Identification
+* Message Generator Contact Information & Document Identification
 
 MIRING Element 2 - Reference Context
-   Reference Sequences and Databases
+* Reference Sequences and Databases
 
 MIRING Element 3 - Full Genotype
    GLStrings and Typings

@@ -1,1 +1,3 @@
-Welcome to the MiringValidator wiki!
+# Miring Validator Wiki
+
+[Rules](Rules.md)
